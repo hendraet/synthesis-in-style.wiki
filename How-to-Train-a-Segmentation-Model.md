@@ -67,7 +67,7 @@ This option can also be used to remove fine-grained noise.
 
 - First, run `create_dataset.py` with the `--debug` flag and verify results
 - If the results contain wrong labels or noise: adapt config or relabel clusters
-- Otherwise: create a dataset that has approximately 400,000 images
+- Otherwise: create a dataset that has approximately 100,000 images
 
 ## Train Segmenter
 
