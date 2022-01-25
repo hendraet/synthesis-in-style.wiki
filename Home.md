@@ -1,5 +1,3 @@
-Welcome to the synthesis-in-style wiki!
-
 To reproduce our experiments, you need to
 
 1. [[Train a StyleGAN model | 1. How to Train StyleGAN2]]
