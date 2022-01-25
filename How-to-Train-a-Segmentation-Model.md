@@ -5,12 +5,18 @@
 ## Create a Segmentation
 
 - Execute `create_semantic_segmentation.py` which can be found under `stylegan_code_finder`
+- If you get an `OpenBLAS Warning` you can either prepend the command with `OMP_NUM_THREADS=1` to turn of multithreading or recompile OpenBLAS from source with `USE_OPENMP=1`
 - Use the best checkpoint of the trained StylGAN model
 - As `--cluster-range` 20 to 24 seems to be sufficient, but more clusters should work out, too. This will however increase the time needed to label the clusters.
 - Will generate 100 images by default -- can be increased using `-n` flag
 - This will create a `semantic_segmentation` directory in the directory of the StyleGAN model
 - Take a look at the images in `cluster_images` and check that the images have the desired properties (e.g. handwriting is present)
 - Determine where cluster colors correlate best with the desired segmentation
+
+
+Example command: 
+
+`python3 create_semantic_segmentation.py /style_gan_models/wpi_auction_catalogues_swagan_balanced_train/2021-08-10T11:49:29.165586/checkpoints/100000.pt -c 20 24 --destination /style_gan_models/wpi_auction_catalogues_swagan_balanced_train/2021-08-10T11:49:29.165586/semantic_segmentation`
 
 ## Label Clusters
 
